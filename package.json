@@ -58,7 +58,7 @@
 		"@types/lodash": "^4.17.21",
 		"@types/mailparser": "^3.4.6",
 		"@typescript-eslint/parser": "~8.32.0",
-		"eslint": "^8.57.0",
+		"eslint": "^10.17.0",
 		"eslint-plugin-n8n-nodes-base": "^1.16.3",
 		"gulp": "^5.0.0",
 		"prettier": "^3.5.3",
